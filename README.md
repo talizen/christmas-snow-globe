@@ -2,7 +2,7 @@
 
 An interactive HD-2D Christmas scene built with Three.js, packaged as a standalone React + Vite project. Free and open source from [Talizen Motion](https://motion.talizen.com/templates/christmas-snow-globe).
 
-[Live demo](https://qftc8klvk2tu.site.creght.cn/play/xmas) · [Source](https://github.com/talizen/christmas-snow-globe)
+[Live demo](https://qgez6bcy1uoi.site.talizen.com/) · [Source](https://github.com/talizen/christmas-snow-globe)
 
 ![Christmas Snow Globe](https://fsu.creght.com/site/2121561300969459712/1796276175210__cover.jpg)
 
