@@ -1,0 +1,26 @@
+{
+  "name": "christmas-snow-globe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Interactive HD-2D Christmas snow globe with a customizable tree, gifts and photo ornaments.",
+  "homepage": "https://motion.talizen.com/templates/christmas-snow-globe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/talizen/christmas-snow-globe.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "three": "0.167.1"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
